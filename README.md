@@ -26,4 +26,4 @@ L'étude repose sur des simulations permettant d'évaluer les performances de pl
 ## Auteur
 Sidney  
 Licence MIASHS  
-TER — 2026
+TER - 2026
